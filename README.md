@@ -184,12 +184,12 @@
 <!-- adm-stats:start -->
 | ADM 1.0.0 | Downloads |
 |---|---:|
-| 🍎 macOS | 4 |
-| 🪟 Windows | 3 |
+| 🍎 macOS | 12 |
+| 🪟 Windows | 13 |
 | 🐧 Linux | 4 |
-| **Total** | **11** |
+| **Total** | **29** |
 
-<sub>Updated daily from GitHub's download counts · counting since 2026-11-11 · last change 2026-11-14 09:51 UTC</sub>
+<sub>Updated daily from GitHub's download counts · counting since 2026-11-11 · last change 2026-11-15 10:27 UTC</sub>
 <!-- adm-stats:end -->
 
 ### Installing
