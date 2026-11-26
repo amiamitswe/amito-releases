@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updated": "2026-11-20 10:58 UTC",
+  "updated": "2026-11-26 11:57 UTC",
   "files": {
     "linux-amd64.deb": 3,
     "linux-arm64.AppImage": 2,
@@ -14,21 +14,21 @@
     "mac-x64.zip": 3,
     "win-arm64.exe": 2,
     "win-arm64.zip": 3,
-    "win-x64.exe": 3,
+    "win-x64.exe": 4,
     "win-x64.zip": 3,
     "win.exe": 2
   },
   "os": {
     "macOS": 16,
-    "Windows": 13,
+    "Windows": 14,
     "Linux": 12
   },
-  "total": 41,
+  "total": 42,
   "allTime": {
     "macOS": 16,
-    "Windows": 13,
+    "Windows": 14,
     "Linux": 12,
-    "total": 41
+    "total": 42
   },
   "releases": 1
 }
